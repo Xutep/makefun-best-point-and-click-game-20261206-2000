@@ -246,5 +246,6 @@ function frame(now) {
 }
 requestAnimationFrame(frame);
 
-// Keep the game honest about its own size for the dossier.
-window.__gullrock = { duskSeconds: DUSK_SECONDS };
+// Keep the game honest about its own size for the dossier, and give
+// automated play-tests a handle on the live game (read-only state).
+window.__gullrock = { duskSeconds: DUSK_SECONDS, game };
